@@ -1,0 +1,92 @@
+[
+  {
+    "file": "docs/start.md",
+    "title": "Start here",
+    "part": "Guide"
+  },
+  {
+    "file": "docs/01.md",
+    "title": "1. Introduction",
+    "part": "2004 edition · Chapters"
+  },
+  {
+    "file": "docs/02.md",
+    "title": "2. The Language of First-Order Logic",
+    "part": "2004 edition · Chapters"
+  },
+  {
+    "file": "docs/03.md",
+    "title": "3. Expressing Knowledge",
+    "part": "2004 edition · Chapters"
+  },
+  {
+    "file": "docs/04.md",
+    "title": "4. Resolution",
+    "part": "2004 edition · Chapters"
+  },
+  {
+    "file": "docs/05.md",
+    "title": "5. Reasoning with Horn Clauses",
+    "part": "2004 edition · Chapters"
+  },
+  {
+    "file": "docs/06.md",
+    "title": "6. Procedural Control of Reasoning",
+    "part": "2004 edition · Chapters"
+  },
+  {
+    "file": "docs/07.md",
+    "title": "7. Rules in Production Systems",
+    "part": "2004 edition · Chapters"
+  },
+  {
+    "file": "docs/08.md",
+    "title": "8. Object-Oriented Representation",
+    "part": "2004 edition · Chapters"
+  },
+  {
+    "file": "docs/09.md",
+    "title": "9. Structured Descriptions",
+    "part": "2004 edition · Chapters"
+  },
+  {
+    "file": "docs/10.md",
+    "title": "10. Inheritance",
+    "part": "2004 edition · Chapters"
+  },
+  {
+    "file": "docs/11.md",
+    "title": "11. Defaults",
+    "part": "2004 edition · Chapters"
+  },
+  {
+    "file": "docs/12.md",
+    "title": "12. Vagueness, Uncertainty, and Degrees of Belief",
+    "part": "2004 edition · Chapters"
+  },
+  {
+    "file": "docs/13.md",
+    "title": "13. Explanation and Diagnosis",
+    "part": "2004 edition · Chapters"
+  },
+  {
+    "file": "docs/14.md",
+    "title": "14. Actions",
+    "part": "2004 edition · Chapters"
+  },
+  {
+    "file": "docs/15.md",
+    "title": "15. Planning",
+    "part": "2004 edition · Chapters"
+  },
+  {
+    "file": "docs/16.md",
+    "title": "16. The Tradeoff between Expressiveness and Tractability",
+    "part": "2004 edition · Chapters"
+  },
+  {
+    "file": "docs/review.md",
+    "title": "Cross-chapter review",
+    "part": "Guide"
+  }
+]
